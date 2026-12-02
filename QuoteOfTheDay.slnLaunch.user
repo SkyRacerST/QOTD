@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "QotdServer\\QotdServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "QotdClient\\QotdClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
